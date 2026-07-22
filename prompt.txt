@@ -1,0 +1,20 @@
+i want to build a attendance calander for college students so that they can find how much lectures happens in tthe semister and how much lectures they have to attend so that their attendace is 95%, 90%,80%,75%and 60% 
+lets start buliding:
+1.i want one login page where students can login through their college id which is basically numbers start with "2510"
+2.after authentication they redirect to page where they have to choose their year of college like 1st,2nd 3rd and 4th
+3.after selection they have to choose their respective branch like for example it,cse,mech,electrical,etc,civil,aiml,aids,ct,csd,iot and vlsi
+4.after that they have to select their standard like A,B or C 
+5.after that they should be able to see their subjects and in and after pressing into any subject they should able to see the no of lecture and  how much lectures they have to attend so that their attendace is 95%, 90%,80%,75%and 60% 
+6.now i will have to enter this only for branch it and section c for this the subjects and lectures daata is given below
+7.subject="LA"-->lectures=50
+same for  sub= "DsPD"-->lec=43 
+       sub="OOPS"-->lec=44
+       sub="FOME"-->lec=42
+        sub="CAO"-->lec=42
+         sub="OE"-->lec=28
+          sub="ESPM"-->lec=29
+           sub="MDM"-->lec=29
+8. also calculate and show the number of lectures for  
+95%, 90%,80%,75%and 60% attandance according to their no of total lecture in the same page of number of lectures
+9. make the whole web site and code in html,css and js
+10. make the website attractive for students and make it in the way that i can add the data for other sections and branches later

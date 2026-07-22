@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance Calendar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <h1>Attendance Calendar</h1>
+        <p>Find semester lecture totals and target attendance counts.</p>
+      </div>
+       <div class="badge">IT - Section C Demo</div>
+    </header>
+
+    <main class="card-grid">
+      <section class="panel visible" id="login-panel">
+        <h2>Login</h2>
+        <p>Enter your college ID. It must start with <strong>2510</strong>.</p>
+        <div class="input-group">
+          <label for="collegeId">College ID</label>
+          <input id="collegeId" type="text" placeholder="251012345" maxlength="12" />
+          <div class="error" id="login-error"></div>
+        </div>
+        <button id="loginBtn" class="primary-btn">Login</button>
+      </section>
+
+      <section class="panel" id="year-panel">
+        <h2>Select Year</h2>
+        <div class="button-row" id="year-buttons"></div>
+      </section>
+
+      <section class="panel" id="branch-panel">
+        <h2>Select Branch</h2>
+        <div class="button-row" id="branch-buttons"></div>
+      </section>
+
+      <section class="panel" id="section-panel">
+        <h2>Select Section</h2>
+        <div class="button-row" id="section-buttons"></div>
+      </section>
+
+      <section class="panel" id="subjects-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Subjects</h2>
+            <p>Select a subject to see lecture counts and targets.</p>
+          </div>
+          <button id="change-options" class="secondary-btn">Change Selection</button>
+        </div>
+        <div class="subject-grid" id="subject-list"></div>
+      </section>
+
+      <section class="panel" id="subject-detail-panel">
+        <div class="panel-header">
+          <div>
+            <h2 id="subject-title">Subject Detail</h2>
+            <p id="subject-subtitle">Lecture totals and attendance targets.</p>
+          </div>
+          <button id="back-to-subjects" class="secondary-btn">Back to Subjects</button>
+        </div>
+        <div class="detail-card">
+          <div class="detail-row"><span>Total lectures</span><strong id="total-lectures">0</strong></div>
+          <div class="detail-row"><span>95% target</span><strong id="target-95">0</strong></div>
+          <div class="detail-row"><span>90% target</span><strong id="target-90">0</strong></div>
+          <div class="detail-row"><span>80% target</span><strong id="target-80">0</strong></div>
+          <div class="detail-row"><span>75% target</span><strong id="target-75">0</strong></div>
+          <div class="detail-row"><span>60% target</span><strong id="target-60">0</strong></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
